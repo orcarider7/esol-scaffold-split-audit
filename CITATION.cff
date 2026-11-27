@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this research note and its verification code. The README cites the original research."
+title: "Which models enter the ESOL split comparison?"
+type: software
+authors:
+  - family-names: Sun
+    given-names: Yingbo
+    website: "https://github.com/orcarider7"
+repository-code: "https://github.com/orcarider7/esol-scaffold-split-audit"
+url: "https://github.com/orcarider7/esol-scaffold-split-audit"
