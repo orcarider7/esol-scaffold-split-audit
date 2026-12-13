@@ -92,6 +92,10 @@ def audit(tables):
               for order in permutations(vectors["scaffold_cv"])]
         below = sum(value < 0.05 for value in ps)
         assert below == (120 if name == "fixed SVR" else 89)
+        if name == "fixed SVR":
+            if not (isclose(min(ps), 0.0134691, abs_tol=1e-7) and
+                    isclose(max(ps), 0.0383391, abs_tol=1e-7)):
+                raise ValueError("Fixed-SVR pairing range differs from report")
         if name == "within-fold minimum":
             assert isclose(min(ps), 0.02573242, abs_tol=1e-8)
             assert isclose(max(ps), 0.06178059, abs_tol=1e-8)
